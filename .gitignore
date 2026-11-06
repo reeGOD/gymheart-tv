@@ -1,0 +1,24 @@
+# .NET / Android
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+*.log
+TestResults/
+
+# Android
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Segredos e configuração local
+appsettings.Development.json
+secrets.json
+.env
+
+# SO
+.DS_Store
+Thumbs.db
